@@ -1,2 +1,2 @@
 # Agileteamproject
-My Mini-Procject For Agile Project
+My Mini-Procject For Agile Practical
